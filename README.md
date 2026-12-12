@@ -12,6 +12,7 @@ This is intentionally focused on useful browsing, prompt study, provenance, and 
 - [OpenArt](https://openart.ai/) - AI image generation, discovery, and workflows.
 - [Civitai Images](https://civitai.com/images) - large community gallery for model outputs and prompts.
 - [PromptHero](https://prompthero.com/) - prompt examples across image generation models.
+- [Pelican Benchmark](https://pelicanbenchmark.com/models) - community collection of the same visual prompt given to many models: each entry is one model's SVG drawing or HTML animation of a pelican riding a bicycle, kept as source rather than screenshots. No scores or rankings.
 
 ## Open metadata and datasets
 
